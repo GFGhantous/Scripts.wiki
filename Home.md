@@ -1,1 +1,1 @@
-Welcome to the R_Scripts wiki!
+Welcome to the Scripts wiki!
